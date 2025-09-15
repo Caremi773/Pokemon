@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="Controllers.CrudGestionarController">
+    <TableView fx:id="tablaEntrenadores" layoutX="20" layoutY="20" prefHeight="300" prefWidth="600">
+        <columns>
+            <TableColumn fx:id="colNombre" text="Nombre" />
+            <TableColumn fx:id="colCorreo" text="Correo" />
+            <TableColumn fx:id="colRegion" text="Región" />
+            <TableColumn fx:id="colGenero" text="Género" />
+        </columns>
+    </TableView>
+
+    <Button layoutX="640" layoutY="40" text="Consultar" onAction="#consultarEntrenadores"/>
+    <Button layoutX="640" layoutY="80" text="Eliminar Seleccionado" onAction="#eliminarEntrenador"/>
+    <Button layoutX="640" layoutY="120" text="Volver" onAction="#volver"/>
+</AnchorPane>

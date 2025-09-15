@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="596.0" prefWidth="467.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controllers.CrudPokemonController">
+   <children>
+      <ImageView fx:id="imgHeader" fitHeight="75.0" fitWidth="481.0" pickOnBounds="true">
+         <image>
+            <Image url="@img/ImagenFondo.png" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="imgFondo" fitHeight="525.0" fitWidth="481.0" layoutY="75.0" pickOnBounds="true">
+         <image>
+            <Image url="@img/im2.jpeg" />
+         </image>
+      </ImageView>
+      <ImageView fx:id="imgPika" fitHeight="150.0" fitWidth="200.0" layoutX="-1.0" layoutY="446.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@img/pika-pika.png" />
+         </image>
+      </ImageView>
+      <Label alignment="CENTER" contentDisplay="CENTER" layoutX="172.0" layoutY="20.0" lineSpacing="1.0" prefHeight="17.0" prefWidth="125.0" text="POKEMON" textAlignment="CENTER" textOverrun="CENTER_WORD_ELLIPSIS">
+         <font>
+            <Font name="System Bold Italic" size="24.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0" startX="0.44549763033175355">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.9342105388641357" green="0.6669225096702576" blue="0.04325048625469208" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Label layoutX="39.0" layoutY="165.0" prefHeight="17.0" prefWidth="53.0" text="Nombre:" textFill="#f5f2f2">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtNombre" layoutX="121.0" layoutY="162.0" prefHeight="25.0" prefWidth="294.0" promptText="Tu Nombre..." />
+      <Label layoutX="39.0" layoutY="201.0" prefHeight="17.0" prefWidth="53.0" text="Correo:" textFill="#f5f2f2">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCorreo" layoutX="121.0" layoutY="198.0" prefHeight="25.0" prefWidth="152.0" promptText="Correo..." />
+      <Label layoutX="280.0" layoutY="201.0" prefHeight="19.0" prefWidth="53.0" text="Edad:" textFill="#f5f2f2">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="cbEdad" layoutX="333.0" layoutY="198.0" prefHeight="25.0" prefWidth="96.0" promptText="???" />
+      <Label layoutX="39.0" layoutY="127.0" prefHeight="35.0" prefWidth="133.0" text="ENTRENADOR:" textFill="#f5f2f2">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="32.0" layoutY="298.0" prefHeight="35.0" prefWidth="133.0" text="POKEMÓN:" textFill="#f5f2f2">
+         <font>
+            <Font name="System Bold Italic" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="39.0" layoutY="236.0" prefHeight="19.0" prefWidth="68.0" text="Telefono:" textFill="#f5f2f2">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtTelefono" layoutX="121.0" layoutY="233.0" prefHeight="25.0" prefWidth="152.0" promptText="Teléfono..." />
+      <Label layoutX="280.0" layoutY="236.0" prefHeight="19.0" prefWidth="53.0" text="Región:" textFill="#f5f2f2">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="cbRegion" layoutX="333.0" layoutY="233.0" prefHeight="25.0" prefWidth="96.0" promptText="???" />
+      <Label layoutX="39.0" layoutY="269.0" prefHeight="19.0" prefWidth="68.0" text="Género:" textFill="#f5f2f2">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <RadioButton fx:id="rbMasculino" layoutX="121.0" layoutY="270.0" mnemonicParsing="false" text="Masculino" textFill="WHITE">
+         <font>
+            <Font size="13.0" />
+         </font>
+         <toggleGroup>
+            <ToggleGroup fx:id="pika" />
+         </toggleGroup>
+      </RadioButton>
+      <RadioButton fx:id="rbFemenino" layoutX="243.0" layoutY="270.0" mnemonicParsing="false" text="Femenino" textFill="WHITE" toggleGroup="$pika">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </RadioButton>
+      <Label layoutX="32.0" layoutY="335.0" prefHeight="19.0" prefWidth="212.0" text="¡Cuántos pokemón quiere?(Máx. 4)" textFill="#f5f2f2">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Label>
+      <ComboBox fx:id="cbCantidad" layoutX="249.0" layoutY="332.0" prefHeight="25.0" prefWidth="96.0" promptText="???" />
+      <CheckBox fx:id="ckMew" layoutX="55.0" layoutY="367.0" mnemonicParsing="false" text="Mew" textFill="#f8f4f4">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="ckRiolu" layoutX="171.0" layoutY="367.0" mnemonicParsing="false" text="Riolu" textFill="#f8f4f4">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="ckPikachu" layoutX="281.0" layoutY="367.0" mnemonicParsing="false" text="Pikachu" textFill="#f8f4f4">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="ckCharmander" layoutX="281.0" layoutY="402.0" mnemonicParsing="false" text="Charmander" textFill="#f8f4f4">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="ckBulbasur" layoutX="171.0" layoutY="402.0" mnemonicParsing="false" text="Bulbasur" textFill="#f8f4f4">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="ckDratini" layoutX="55.0" layoutY="402.0" mnemonicParsing="false" text="Dratini" textFill="#f8f4f4">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="ckDarkrai" layoutX="55.0" layoutY="436.0" mnemonicParsing="false" text="Darkrai" textFill="#f8f4f4">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="ckDialga" layoutX="171.0" layoutY="436.0" mnemonicParsing="false" text="Dialga" textFill="#f8f4f4">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="ckSnorlax" layoutX="281.0" layoutY="436.0" mnemonicParsing="false" text="Snorlax" textFill="#f8f4f4">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </CheckBox>
+      <Button fx:id="btnGuardar" layoutX="122.0" layoutY="483.0" mnemonicParsing="false" onAction="#guardarPokemons" prefHeight="27.0" prefWidth="81.0" text="Guardar">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnLimpiar" layoutX="272.0" layoutY="483.0" mnemonicParsing="false" onAction="#limpiarPokemons" prefHeight="27.0" prefWidth="81.0" text="Limpiar">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
